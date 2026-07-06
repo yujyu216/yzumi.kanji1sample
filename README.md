@@ -1,0 +1,1 @@
+# yzumi.kanji1sample
